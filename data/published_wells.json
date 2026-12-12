@@ -735,5 +735,38 @@
     "tdh_ft": 330,
     "tank_gal": 44,
     "date": "2026-11-05"
+  },
+  {
+    "well_name": "A 400 Ft Well",
+    "slug": "a-400-ft-well-tdh-tank-wire-calculator",
+    "title": "A 400 Ft Well TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for A 400 Ft Well.",
+    "hp": 1.5,
+    "gpm": 10,
+    "tdh_ft": 542,
+    "tank_gal": 44,
+    "date": "2026-12-12"
+  },
+  {
+    "well_name": "Sprinkler System",
+    "slug": "sprinkler-system-tdh-tank-wire-calculator",
+    "title": "Sprinkler System TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for Sprinkler System.",
+    "hp": 0.75,
+    "gpm": 10,
+    "tdh_ft": 330,
+    "tank_gal": 44,
+    "date": "2026-12-12"
+  },
+  {
+    "well_name": "Wx-202 Specs",
+    "slug": "wx-202-specs-tdh-tank-wire-calculator",
+    "title": "Wx-202 Specs TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for Wx-202 Specs.",
+    "hp": 0.75,
+    "gpm": 10,
+    "tdh_ft": 330,
+    "tank_gal": 44,
+    "date": "2026-12-12"
   }
 ]

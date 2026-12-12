@@ -7,6 +7,24 @@
     <atom:link href="https://hanifsalman11.github.io/well-pump-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Wx-202 Specs TDH, Pressure Tank & Wire Size Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/well-pump-index/wx-202-specs-tdh-tank-wire-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/well-pump-index/wx-202-specs-tdh-tank-wire-calculator.html</guid>
+      <description>Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for Wx-202 Specs.</description>
+    </item>
+    <item>
+      <title>Sprinkler System TDH, Pressure Tank & Wire Size Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/well-pump-index/sprinkler-system-tdh-tank-wire-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/well-pump-index/sprinkler-system-tdh-tank-wire-calculator.html</guid>
+      <description>Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for Sprinkler System.</description>
+    </item>
+    <item>
+      <title>A 400 Ft Well TDH, Pressure Tank & Wire Size Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/well-pump-index/a-400-ft-well-tdh-tank-wire-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/well-pump-index/a-400-ft-well-tdh-tank-wire-calculator.html</guid>
+      <description>Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for A 400 Ft Well.</description>
+    </item>
+    <item>
       <title>Wx 203 Home Depot TDH, Pressure Tank & Wire Size Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/well-pump-index/wx-203-home-depot-tdh-tank-wire-calculator.html</link>
       <guid>https://hanifsalman11.github.io/well-pump-index/wx-203-home-depot-tdh-tank-wire-calculator.html</guid>
@@ -167,24 +185,6 @@
       <link>https://hanifsalman11.github.io/well-pump-index/4-bedroom-house-tdh-tank-wire-calculator.html</link>
       <guid>https://hanifsalman11.github.io/well-pump-index/4-bedroom-house-tdh-tank-wire-calculator.html</guid>
       <description>Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for 4 Bedroom House.</description>
-    </item>
-    <item>
-      <title>Irrigation System TDH, Pressure Tank & Wire Size Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/well-pump-index/irrigation-system-tdh-tank-wire-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/well-pump-index/irrigation-system-tdh-tank-wire-calculator.html</guid>
-      <description>Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for Irrigation System.</description>
-    </item>
-    <item>
-      <title>Irrigation TDH, Pressure Tank & Wire Size Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/well-pump-index/irrigation-tdh-tank-wire-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/well-pump-index/irrigation-tdh-tank-wire-calculator.html</guid>
-      <description>Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for Irrigation.</description>
-    </item>
-    <item>
-      <title>4 Inch Casing TDH, Pressure Tank & Wire Size Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/well-pump-index/4-inch-casing-tdh-tank-wire-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/well-pump-index/4-inch-casing-tdh-tank-wire-calculator.html</guid>
-      <description>Calculate exact Total Dynamic Head (330 ft TDH), pressure tank drawdown (11.9 gal on 44-gal tank), and 230V submersible wire gauge (12 AWG Submersible Copper) for 4 Inch Casing.</description>
     </item>
   </channel>
 </rss>
