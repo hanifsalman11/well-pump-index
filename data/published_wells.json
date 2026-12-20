@@ -768,5 +768,27 @@
     "tdh_ft": 330,
     "tank_gal": 44,
     "date": "2026-12-12"
+  },
+  {
+    "well_name": "2 Houses",
+    "slug": "2-houses-tdh-tank-wire-calculator",
+    "title": "2 Houses TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for 2 Houses.",
+    "hp": 0.75,
+    "gpm": 10,
+    "tdh_ft": 330,
+    "tank_gal": 44,
+    "date": "2026-12-20"
+  },
+  {
+    "well_name": "3 Bedroom House",
+    "slug": "3-bedroom-house-tdh-tank-wire-calculator",
+    "title": "3 Bedroom House TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for 3 Bedroom House.",
+    "hp": 0.75,
+    "gpm": 10,
+    "tdh_ft": 330,
+    "tank_gal": 44,
+    "date": "2026-12-20"
   }
 ]
