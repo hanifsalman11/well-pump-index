@@ -812,5 +812,16 @@
     "tdh_ft": 330,
     "tank_gal": 44,
     "date": "2026-12-30"
+  },
+  {
+    "well_name": "Pressure Tank   Pdf",
+    "slug": "pressure-tank-pdf-tdh-tank-wire-calculator",
+    "title": "Pressure Tank   Pdf TDH, Pressure Tank & Wire Size Calculator (2026)",
+    "description": "Calculate exact Total Dynamic Head (TDH), pressure tank drawdown gallons, and 230V submersible copper wire gauge for Pressure Tank   Pdf.",
+    "hp": 0.75,
+    "gpm": 10,
+    "tdh_ft": 330,
+    "tank_gal": 44,
+    "date": "2027-01-02"
   }
 ]
